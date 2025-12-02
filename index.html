@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accidentologie Industrielle 2024 - Diagrammes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            padding: 20px;
+        }
+        .chart-container {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .bar-chart {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .bar-item {
+            display: flex;
+            align-items: center;
+            height: 30px;
+            font-size: 14px;
+        }
+        .bar-label {
+            width: 200px; /* Espace fixe pour les libellés */
+            font-weight: bold;
+            color: #555;
+            flex-shrink: 0;
+        }
+        .bar-value {
+            height: 100%;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            color: white;
+            padding-right: 10px;
+            box-sizing: border-box;
+            transition: width 1s ease-out;
+            min-width: 50px; /* Pour que le pourcentage soit visible */
+        }
+        
+        /* Styles spécifiques aux couleurs des graphiques */
+        .secteur-bar { background-color: #007bff; }
+        .consequence-bar { background-color: #28a745; }
+
+        /* Animation au survol */
+        .bar-value:hover {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="chart-container">
+        <h2>Classement des Secteurs les Plus Accidentogènes en 2024</h2>
+        
+        <div class="bar-chart">
+            
+            <div class="bar-item">
+                <div class="bar-label">Industrie agroalimentaire</div>
+                <div class="bar-value secteur-bar" style="width: 18%;">18%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Secteur des déchets</div>
+                <div class="bar-value secteur-bar" style="width: 12%;">12%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Agriculture et élevages</div>
+                <div class="bar-value secteur-bar" style="width: 11%;">11%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Industrie chimique et pharmaceutique</div>
+            
+                <div class="bar-value secteur-bar" style="width: 8%;">8%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Industrie métallurgique</div>
+                <div class="bar-value secteur-bar" style="width: 7%;">7%</div>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <h2>Conséquences des Accidents Industriels en 2024</h2>
+       
+        <div class="bar-chart">
+            
+            <div class="bar-item">
+                <div class="bar-label">Conséquences économiques</div>
+                <div class="bar-value consequence-bar" style="width: 48%;">70%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Conséquences environnementales</div>
+                <div class="bar-value consequence-bar" style="width: 33%;">57%</div>
+            </div>
+
+            <div class="bar-item">
+                <div class="bar-label">Conséquences humaines</div>
+                <div class="bar-value consequence-bar" style="width: 19%;">27%</div>
+            </div>
+            
+        </div>
+        <p style="font-size: 12px; margin-top: 20px;">*Les pourcentages peuvent dépasser 100% car un accident peut avoir plusieurs types de conséquences.</p>
+    </div>
+
+</body>
+</html>
